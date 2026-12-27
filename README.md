@@ -17,7 +17,7 @@ We compared **Llama 3.2 3B** and **Qwen 2.5 3B** across 8 sampling configuration
 |---|---|
 | Member 1 | [@HaqdadKhan-xai](https://github.com/HaqdadKhan-xai) |
 | Member 2 | [@enamulhaq768-star](https://github.com/enamulhaq768-star) |
-| Member 3 | [@hassan-farooq](https://github.com/hassanfarooq) |
+| Member 3 | [@hassan84-coder](https://github.com/hassan84-coder) |
 
 ## What We Tested
 
