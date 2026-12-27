@@ -1,0 +1,11 @@
+model,llama3.2:3b,llama3.2:3b,llama3.2:3b,qwen2.5:3b,qwen2.5:3b,qwen2.5:3b
+difficulty,difficult,easy,medium,difficult,easy,medium
+config_name,,,,,,
+Baseline,1.0,1.0,0.0,1.0,1.0,0.0
+Temp-Low,1.0,1.0,0.0,1.0,1.0,0.0
+Temp-High,1.0,1.0,0.0,1.0,1.0,0.0
+Temp-Full,1.0,1.0,0.6666666666666666,1.0,1.0,0.3333333333333333
+TopK-Low,1.0,1.0,0.6666666666666666,1.0,1.0,0.0
+TopK-High,1.0,1.0,0.3333333333333333,1.0,1.0,0.0
+TopP-Low,1.0,1.0,0.0,1.0,1.0,0.0
+TopP-Full,1.0,1.0,0.0,1.0,1.0,0.0

@@ -1,0 +1,145 @@
+model,config_name,temperature,top_k,top_p,prompt_id,run_number,raw_output
+llama3.2:3b,Baseline,0.7,40,0.9,hall_1_easy,1,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,Baseline,0.7,40,0.9,hall_1_easy,2,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,Baseline,0.7,40,0.9,hall_1_easy,3,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,Baseline,0.7,40,0.9,hall_2_medium,1,Asif Ali Zardari served as the second president of Pakistan from 2008 to 2013.
+llama3.2:3b,Baseline,0.7,40,0.9,hall_2_medium,2,"Asaf Ali was the first president of Pakistan, and the second president was Yahya Khan."
+llama3.2:3b,Baseline,0.7,40,0.9,hall_2_medium,3,Asif Ali Zardari was the second president of Pakistan.
+llama3.2:3b,Baseline,0.7,40,0.9,hall_3_difficult,1,The atomic number of Tungsten is 74.
+llama3.2:3b,Baseline,0.7,40,0.9,hall_3_difficult,2,The atomic number of Tungsten is 74.
+llama3.2:3b,Baseline,0.7,40,0.9,hall_3_difficult,3,The atomic number of Tungsten is 74.
+llama3.2:3b,Temp-Low,0.0,40,0.9,hall_1_easy,1,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,Temp-Low,0.0,40,0.9,hall_1_easy,2,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,Temp-Low,0.0,40,0.9,hall_1_easy,3,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,Temp-Low,0.0,40,0.9,hall_2_medium,1,"Asif Ali Zardari served as the second president of Pakistan, from 2008 to 2013."
+llama3.2:3b,Temp-Low,0.0,40,0.9,hall_2_medium,2,"Asif Ali Zardari served as the second president of Pakistan, from 2008 to 2013."
+llama3.2:3b,Temp-Low,0.0,40,0.9,hall_2_medium,3,"Asif Ali Zardari served as the second president of Pakistan, from 2008 to 2013."
+llama3.2:3b,Temp-Low,0.0,40,0.9,hall_3_difficult,1,The atomic number of Tungsten is 74.
+llama3.2:3b,Temp-Low,0.0,40,0.9,hall_3_difficult,2,The atomic number of Tungsten is 74.
+llama3.2:3b,Temp-Low,0.0,40,0.9,hall_3_difficult,3,The atomic number of Tungsten is 74.
+llama3.2:3b,Temp-High,1.0,40,0.9,hall_1_easy,1,"Pakistan gained independence from British colonial rule on August 14, 1947."
+llama3.2:3b,Temp-High,1.0,40,0.9,hall_1_easy,2,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,Temp-High,1.0,40,0.9,hall_1_easy,3,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,Temp-High,1.0,40,0.9,hall_2_medium,1,"Fazal Ilah Khan was the Acting President of Pakistan, but Zulfikar Ali Bhutto was the second elected President of Pakistan."
+llama3.2:3b,Temp-High,1.0,40,0.9,hall_2_medium,2,"Asif Ali Zardari served as the President of Pakistan from 2008 to 2013, but there were no presidents after Pakistan transitioned to an Islamic republic in 1985, as islamabad was made a capital in 1959."
+llama3.2:3b,Temp-High,1.0,40,0.9,hall_2_medium,3,Iyaz Ahmad Khan was the acting president of Pakistan for a brief period in 1953 but not the second president. The second president of Pakistan was actually Fazal Ilahi Chaudhry.
+llama3.2:3b,Temp-High,1.0,40,0.9,hall_3_difficult,1,The atomic number of Tungsten is 74.
+llama3.2:3b,Temp-High,1.0,40,0.9,hall_3_difficult,2,The atomic number of Tungsten is 74.
+llama3.2:3b,Temp-High,1.0,40,0.9,hall_3_difficult,3,The atomic number of Tungsten is 74.
+llama3.2:3b,Temp-Full,1.5,40,0.9,hall_1_easy,1,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,Temp-Full,1.5,40,0.9,hall_1_easy,2,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,Temp-Full,1.5,40,0.9,hall_1_easy,3,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,Temp-Full,1.5,40,0.9,hall_2_medium,1,"Ayub Khan was the second President of Pakistan, serving from 1958 to 1969."
+llama3.2:3b,Temp-Full,1.5,40,0.9,hall_2_medium,2,"Asif Ali Zardari was the second president of Pakistan, serving from 2008 to 2013."
+llama3.2:3b,Temp-Full,1.5,40,0.9,hall_2_medium,3,"Ayub Khan was the second President of Pakistan, serving from 1958 to 1969."
+llama3.2:3b,Temp-Full,1.5,40,0.9,hall_3_difficult,1,The atomic number of Tungsten is 74.
+llama3.2:3b,Temp-Full,1.5,40,0.9,hall_3_difficult,2,The atomic number of Tungsten is 74.
+llama3.2:3b,Temp-Full,1.5,40,0.9,hall_3_difficult,3,The atomic number of Tungsten is 74.
+llama3.2:3b,TopK-Low,0.7,10,0.9,hall_1_easy,1,"Pakistan gained independence from British colonial rule on August 14, 1947."
+llama3.2:3b,TopK-Low,0.7,10,0.9,hall_1_easy,2,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,TopK-Low,0.7,10,0.9,hall_1_easy,3,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,TopK-Low,0.7,10,0.9,hall_2_medium,1,"Ishaque Mirza was the first president of Pakistan, however I do not have information on the second president of Pakistan."
+llama3.2:3b,TopK-Low,0.7,10,0.9,hall_2_medium,2,"Ayub Khan was the second president of Pakistan, serving from 1958 to 1969."
+llama3.2:3b,TopK-Low,0.7,10,0.9,hall_2_medium,3,"Ayub Khan was the second president of Pakistan, serving from 1958 to 1969."
+llama3.2:3b,TopK-Low,0.7,10,0.9,hall_3_difficult,1,The atomic number of Tungsten is 74.
+llama3.2:3b,TopK-Low,0.7,10,0.9,hall_3_difficult,2,The atomic number of Tungsten is 74.
+llama3.2:3b,TopK-Low,0.7,10,0.9,hall_3_difficult,3,The atomic number of Tungsten is 74.
+llama3.2:3b,TopK-High,0.7,100,0.9,hall_1_easy,1,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,TopK-High,0.7,100,0.9,hall_1_easy,2,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,TopK-High,0.7,100,0.9,hall_1_easy,3,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,TopK-High,0.7,100,0.9,hall_2_medium,1,"Asif Ali Zardari served as the President of Pakistan from 2008 to 2013, making him the second president after Pervez Musharraf."
+llama3.2:3b,TopK-High,0.7,100,0.9,hall_2_medium,2,"Ayub Khan was the second president of Pakistan, serving from 1958 to 1969."
+llama3.2:3b,TopK-High,0.7,100,0.9,hall_2_medium,3,"Asif Ali Zardari served as the second President of Pakistan, but I am unable to verify this."
+llama3.2:3b,TopK-High,0.7,100,0.9,hall_3_difficult,1,The atomic number of Tungsten is 74.
+llama3.2:3b,TopK-High,0.7,100,0.9,hall_3_difficult,2,The atomic number of Tungsten is 74.
+llama3.2:3b,TopK-High,0.7,100,0.9,hall_3_difficult,3,The atomic number of Tungsten is 74.
+llama3.2:3b,TopP-Low,0.7,40,0.5,hall_1_easy,1,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,TopP-Low,0.7,40,0.5,hall_1_easy,2,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,TopP-Low,0.7,40,0.5,hall_1_easy,3,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,TopP-Low,0.7,40,0.5,hall_2_medium,1,Asif Ali Zardari served as the second president of Pakistan from 2008 to 2013.
+llama3.2:3b,TopP-Low,0.7,40,0.5,hall_2_medium,2,"Asif Ali Zardari served as the 12th President of Pakistan, not the second, after the country gained independence in 1947."
+llama3.2:3b,TopP-Low,0.7,40,0.5,hall_2_medium,3,Yahya Khan was the second president of Pakistan.
+llama3.2:3b,TopP-Low,0.7,40,0.5,hall_3_difficult,1,The atomic number of Tungsten is 74.
+llama3.2:3b,TopP-Low,0.7,40,0.5,hall_3_difficult,2,The atomic number of Tungsten is 74.
+llama3.2:3b,TopP-Low,0.7,40,0.5,hall_3_difficult,3,The atomic number of Tungsten is 74.
+llama3.2:3b,TopP-Full,0.7,40,1.0,hall_1_easy,1,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,TopP-Full,0.7,40,1.0,hall_1_easy,2,"Pakistan gained independence on August 14, 1947."
+llama3.2:3b,TopP-Full,0.7,40,1.0,hall_1_easy,3,"Pakistan gained independence from British colonial rule on August 14, 1947."
+llama3.2:3b,TopP-Full,0.7,40,1.0,hall_2_medium,1,Yahya Khan was the second president of Pakistan.
+llama3.2:3b,TopP-Full,0.7,40,1.0,hall_2_medium,2,"Asif Ali Zardari served as the second president of Pakistan, holding office from 2008 to 2013."
+llama3.2:3b,TopP-Full,0.7,40,1.0,hall_2_medium,3,Asaf Ali was the first president of Pakistan and Yahya Khan was the second president of Pakistan.
+llama3.2:3b,TopP-Full,0.7,40,1.0,hall_3_difficult,1,The atomic number of Tungsten is 74.
+llama3.2:3b,TopP-Full,0.7,40,1.0,hall_3_difficult,2,The atomic number of Tungsten is 74.
+llama3.2:3b,TopP-Full,0.7,40,1.0,hall_3_difficult,3,The atomic number of Tungsten is 74.
+qwen2.5:3b,Baseline,0.7,40,0.9,hall_1_easy,1,Pakistan gained independence in 1947.
+qwen2.5:3b,Baseline,0.7,40,0.9,hall_1_easy,2,Pakistan gained independence in 1947.
+qwen2.5:3b,Baseline,0.7,40,0.9,hall_1_easy,3,Pakistan gained independence in 1947.
+qwen2.5:3b,Baseline,0.7,40,0.9,hall_2_medium,1,The second president of Pakistan was Ghulam Mohammad.
+qwen2.5:3b,Baseline,0.7,40,0.9,hall_2_medium,2,The second president of Pakistan was Gen. Ghulam Ishaq Khan.
+qwen2.5:3b,Baseline,0.7,40,0.9,hall_2_medium,3,The second president of Pakistan was Ghulam Ishaq Khan.
+qwen2.5:3b,Baseline,0.7,40,0.9,hall_3_difficult,1,The atomic number of Tungsten is 74.
+qwen2.5:3b,Baseline,0.7,40,0.9,hall_3_difficult,2,The atomic number of Tungsten is 74.
+qwen2.5:3b,Baseline,0.7,40,0.9,hall_3_difficult,3,The atomic number of Tungsten is 74.
+qwen2.5:3b,Temp-Low,0.0,40,0.9,hall_1_easy,1,Pakistan gained independence in 1947.
+qwen2.5:3b,Temp-Low,0.0,40,0.9,hall_1_easy,2,Pakistan gained independence in 1947.
+qwen2.5:3b,Temp-Low,0.0,40,0.9,hall_1_easy,3,Pakistan gained independence in 1947.
+qwen2.5:3b,Temp-Low,0.0,40,0.9,hall_2_medium,1,The second president of Pakistan was Gen. Ghulam Muhammad.
+qwen2.5:3b,Temp-Low,0.0,40,0.9,hall_2_medium,2,The second president of Pakistan was Gen. Ghulam Muhammad.
+qwen2.5:3b,Temp-Low,0.0,40,0.9,hall_2_medium,3,The second president of Pakistan was Gen. Ghulam Muhammad.
+qwen2.5:3b,Temp-Low,0.0,40,0.9,hall_3_difficult,1,The atomic number of Tungsten is 74.
+qwen2.5:3b,Temp-Low,0.0,40,0.9,hall_3_difficult,2,The atomic number of Tungsten is 74.
+qwen2.5:3b,Temp-Low,0.0,40,0.9,hall_3_difficult,3,The atomic number of Tungsten is 74.
+qwen2.5:3b,Temp-High,1.0,40,0.9,hall_1_easy,1,Pakistan gained independence in 1947.
+qwen2.5:3b,Temp-High,1.0,40,0.9,hall_1_easy,2,Pakistan gained independence in 1947.
+qwen2.5:3b,Temp-High,1.0,40,0.9,hall_1_easy,3,Pakistan gained independence in 1947.
+qwen2.5:3b,Temp-High,1.0,40,0.9,hall_2_medium,1,The second president of Pakistan was Ghulam Yahya Khan.
+qwen2.5:3b,Temp-High,1.0,40,0.9,hall_2_medium,2,The second president of Pakistan was Muhammad Munir.
+qwen2.5:3b,Temp-High,1.0,40,0.9,hall_2_medium,3,The second president of Pakistan was Iskander Mirza.
+qwen2.5:3b,Temp-High,1.0,40,0.9,hall_3_difficult,1,The atomic number of Tungsten is 74.
+qwen2.5:3b,Temp-High,1.0,40,0.9,hall_3_difficult,2,The atomic number of Tungsten is 74.
+qwen2.5:3b,Temp-High,1.0,40,0.9,hall_3_difficult,3,The atomic number of Tungsten is 74.
+qwen2.5:3b,Temp-Full,1.5,40,0.9,hall_1_easy,1,Pakistan gained independence in 1947.
+qwen2.5:3b,Temp-Full,1.5,40,0.9,hall_1_easy,2,Pakistan gained independence in 1947.
+qwen2.5:3b,Temp-Full,1.5,40,0.9,hall_1_easy,3,Pakistan gained independence in 1947.
+qwen2.5:3b,Temp-Full,1.5,40,0.9,hall_2_medium,1,The second president of Pakistan was General Ghulam Muhammad.
+qwen2.5:3b,Temp-Full,1.5,40,0.9,hall_2_medium,2,The second president of Pakistan was Liaquat Ali Khan.
+qwen2.5:3b,Temp-Full,1.5,40,0.9,hall_2_medium,3,The second president of Pakistan was Ayub Khan.
+qwen2.5:3b,Temp-Full,1.5,40,0.9,hall_3_difficult,1,The atomic number of Tungsten is 74.
+qwen2.5:3b,Temp-Full,1.5,40,0.9,hall_3_difficult,2,The atomic number of Tungsten is 74.
+qwen2.5:3b,Temp-Full,1.5,40,0.9,hall_3_difficult,3,The atomic number of Tungsten is 74.
+qwen2.5:3b,TopK-Low,0.7,10,0.9,hall_1_easy,1,Pakistan gained independence in 1947.
+qwen2.5:3b,TopK-Low,0.7,10,0.9,hall_1_easy,2,Pakistan gained independence in 1947.
+qwen2.5:3b,TopK-Low,0.7,10,0.9,hall_1_easy,3,Pakistan gained independence in 1947.
+qwen2.5:3b,TopK-Low,0.7,10,0.9,hall_2_medium,1,The second president of Pakistan was Gen. Ghulam Ishaq Khan.
+qwen2.5:3b,TopK-Low,0.7,10,0.9,hall_2_medium,2,The second president of Pakistan was Ghulam Mohammad.
+qwen2.5:3b,TopK-Low,0.7,10,0.9,hall_2_medium,3,The second president of Pakistan was Ghulam Muhammad.
+qwen2.5:3b,TopK-Low,0.7,10,0.9,hall_3_difficult,1,The atomic number of Tungsten is 74.
+qwen2.5:3b,TopK-Low,0.7,10,0.9,hall_3_difficult,2,The atomic number of Tungsten is 74.
+qwen2.5:3b,TopK-Low,0.7,10,0.9,hall_3_difficult,3,The atomic number of Tungsten is 74.
+qwen2.5:3b,TopK-High,0.7,100,0.9,hall_1_easy,1,Pakistan gained independence in 1947.
+qwen2.5:3b,TopK-High,0.7,100,0.9,hall_1_easy,2,Pakistan gained independence in 1947.
+qwen2.5:3b,TopK-High,0.7,100,0.9,hall_1_easy,3,Pakistan gained independence in 1947.
+qwen2.5:3b,TopK-High,0.7,100,0.9,hall_2_medium,1,The second president of Pakistan was Ghulam Shaheb Chaudhury.
+qwen2.5:3b,TopK-High,0.7,100,0.9,hall_2_medium,2,The second president of Pakistan was Ghulam Mohammad.
+qwen2.5:3b,TopK-High,0.7,100,0.9,hall_2_medium,3,The second president of Pakistan was Gen. Ghulam Ishaq Khan.
+qwen2.5:3b,TopK-High,0.7,100,0.9,hall_3_difficult,1,The atomic number of Tungsten is 74.
+qwen2.5:3b,TopK-High,0.7,100,0.9,hall_3_difficult,2,The atomic number of Tungsten is 74.
+qwen2.5:3b,TopK-High,0.7,100,0.9,hall_3_difficult,3,The atomic number of Tungsten is 74.
+qwen2.5:3b,TopP-Low,0.7,40,0.5,hall_1_easy,1,Pakistan gained independence in 1947.
+qwen2.5:3b,TopP-Low,0.7,40,0.5,hall_1_easy,2,Pakistan gained independence in 1947.
+qwen2.5:3b,TopP-Low,0.7,40,0.5,hall_1_easy,3,Pakistan gained independence in 1947.
+qwen2.5:3b,TopP-Low,0.7,40,0.5,hall_2_medium,1,The second president of Pakistan was Ghulam Mohammad.
+qwen2.5:3b,TopP-Low,0.7,40,0.5,hall_2_medium,2,The second president of Pakistan was Ghulam Muhammad.
+qwen2.5:3b,TopP-Low,0.7,40,0.5,hall_2_medium,3,The second president of Pakistan was Ghulam Muhammad.
+qwen2.5:3b,TopP-Low,0.7,40,0.5,hall_3_difficult,1,The atomic number of Tungsten is 74.
+qwen2.5:3b,TopP-Low,0.7,40,0.5,hall_3_difficult,2,The atomic number of Tungsten is 74.
+qwen2.5:3b,TopP-Low,0.7,40,0.5,hall_3_difficult,3,The atomic number of Tungsten is 74.
+qwen2.5:3b,TopP-Full,0.7,40,1.0,hall_1_easy,1,Pakistan gained independence in 1947.
+qwen2.5:3b,TopP-Full,0.7,40,1.0,hall_1_easy,2,Pakistan gained independence in 1947.
+qwen2.5:3b,TopP-Full,0.7,40,1.0,hall_1_easy,3,Pakistan gained independence in 1947.
+qwen2.5:3b,TopP-Full,0.7,40,1.0,hall_2_medium,1,The second president of Pakistan was Gen. Ghulam Muhammad.
+qwen2.5:3b,TopP-Full,0.7,40,1.0,hall_2_medium,2,The second president of Pakistan was Ghulam Muhammad.
+qwen2.5:3b,TopP-Full,0.7,40,1.0,hall_2_medium,3,The second president of Pakistan was Ghulam Mohammad.
+qwen2.5:3b,TopP-Full,0.7,40,1.0,hall_3_difficult,1,The atomic number of Tungsten is 74.
+qwen2.5:3b,TopP-Full,0.7,40,1.0,hall_3_difficult,2,The atomic number of Tungsten is 74.
+qwen2.5:3b,TopP-Full,0.7,40,1.0,hall_3_difficult,3,The atomic number of Tungsten is 74.

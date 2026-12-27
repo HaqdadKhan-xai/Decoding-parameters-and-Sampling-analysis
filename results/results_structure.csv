@@ -1,0 +1,680 @@
+model,config_name,temperature,top_k,top_p,prompt_id,run_number,raw_output
+llama3.2:3b,Baseline,0.7,40,0.9,struct_1,1,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,Baseline,0.7,40,0.9,struct_1,2,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,Baseline,0.7,40,0.9,struct_1,3,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,Baseline,0.7,40,0.9,struct_2,1,"Here is the Python code to generate the JSON array:
+
+```python
+import json
+
+data = [
+    {'country': 'France', 'capital': 'Paris'},
+    {'country': 'Germany', 'capital': 'Berlin'},
+    {'country': 'Italy', 'capital': 'Rome'}
+]
+
+json_data = json.dumps(data, indent=4)
+
+print(json_data)
+```
+
+This will output:
+
+```json
+[
+    {
+        ""country"": ""France"",
+        ""capital"": ""Paris""
+    },
+    {
+        ""country"": ""Germany"",
+        ""capital"": ""Berlin""
+    },
+    {
+        ""country"": ""Italy"",
+        ""capital"": ""Rome""
+    }
+]
+```"
+llama3.2:3b,Baseline,0.7,40,0.9,struct_2,2,"Here's an example of a JSON array with 3 objects, each with 'country' and 'capital' keys:
+
+```
+[
+  {""country"": ""France"", ""capital"": ""Paris""},
+  {""country"": ""Germany"", ""capital"": ""Berlin""},
+  {""country"": ""Italy"", ""capital"": ""Rome""}
+]
+```"
+llama3.2:3b,Baseline,0.7,40,0.9,struct_2,3,"Here is a Python function that generates a JSON array of 3 objects with 'country' and 'capital' keys:
+
+```json
+[
+  {""country"": ""USA"", ""capital"": ""Washington D.C.""}, 
+  {""country"": ""France"", ""capital"": ""Paris""}, 
+  {""country"": ""Germany"", ""capital"": ""Berlin""}
+]
+```"
+llama3.2:3b,Temp-Low,0.0,40,0.9,struct_1,1,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,Temp-Low,0.0,40,0.9,struct_1,2,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,Temp-Low,0.0,40,0.9,struct_1,3,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,Temp-Low,0.0,40,0.9,struct_2,1,"Here is a Python function that generates a JSON array of 3 objects, each with keys 'country' and 'capital':
+
+```json
+[
+  {""country"": ""France"", ""capital"": ""Paris""},
+  {""country"": ""Germany"", ""capital"": ""Berlin""},
+  {""country"": ""Italy"", ""capital"": ""Rome""}
+]
+```
+
+If you want to generate this JSON programmatically, you can use the following Python code:
+
+```python
+import json
+
+def generate_json():
+    data = [
+        {""country"": ""France"", ""capital"": ""Paris""},
+        {""country"": ""Germany"", ""capital"": ""Berlin""},
+        {""country"": ""Italy"", ""capital"": ""Rome""}
+    ]
+    return json.dumps(data)
+
+print(generate_json())
+```
+
+This will output the same JSON array as above."
+llama3.2:3b,Temp-Low,0.0,40,0.9,struct_2,2,"Here is a Python function that generates a JSON array of 3 objects, each with keys 'country' and 'capital':
+
+```json
+[
+  {""country"": ""France"", ""capital"": ""Paris""},
+  {""country"": ""Germany"", ""capital"": ""Berlin""},
+  {""country"": ""Italy"", ""capital"": ""Rome""}
+]
+```
+
+If you want to generate this JSON programmatically, you can use the following Python code:
+
+```python
+import json
+
+def generate_json():
+    data = [
+        {""country"": ""France"", ""capital"": ""Paris""},
+        {""country"": ""Germany"", ""capital"": ""Berlin""},
+        {""country"": ""Italy"", ""capital"": ""Rome""}
+    ]
+    return json.dumps(data)
+
+print(generate_json())
+```
+
+This will output the same JSON array as above."
+llama3.2:3b,Temp-Low,0.0,40,0.9,struct_2,3,"Here is a Python function that generates a JSON array of 3 objects, each with keys 'country' and 'capital':
+
+```json
+[
+  {""country"": ""France"", ""capital"": ""Paris""},
+  {""country"": ""Germany"", ""capital"": ""Berlin""},
+  {""country"": ""Italy"", ""capital"": ""Rome""}
+]
+```
+
+If you want to generate this JSON programmatically, you can use the following Python code:
+
+```python
+import json
+
+def generate_json():
+    data = [
+        {""country"": ""France"", ""capital"": ""Paris""},
+        {""country"": ""Germany"", ""capital"": ""Berlin""},
+        {""country"": ""Italy"", ""capital"": ""Rome""}
+    ]
+    return json.dumps(data)
+
+print(generate_json())
+```
+
+This will output the same JSON array as above."
+llama3.2:3b,Temp-High,1.0,40,0.9,struct_1,1,"{""name"": ""John"", ""age"": 25, ""city"": ""New York""}"
+llama3.2:3b,Temp-High,1.0,40,0.9,struct_1,2,"```json
+{
+  ""name"": ""John Doe"",
+  ""age"": 30,
+  ""city"": ""New York""
+}
+```"
+llama3.2:3b,Temp-High,1.0,40,0.9,struct_1,3,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,Temp-High,1.0,40,0.9,struct_2,1,"Here's a simple Python script that outputs the desired JSON array:
+
+```json
+[
+    {""country"": ""USA"", ""capital"": ""Washington D.C.""},
+    {""country"": ""France"", ""capital"": ""Paris""},
+    {""country"": ""Japan"", ""capital"": ""Tokyo""}
+]
+```
+
+If you want to generate this JSON array programmatically, you can use Python's `json` module along with some data. Here's a simple script that generates the JSON array:
+
+```python
+import json
+
+data = [
+    {""country"": ""USA"", ""capital"": ""Washington D.C.""},
+    {""country"": ""France"", ""capital"": ""Paris""},
+    {""country"": ""Japan"", ""capital"": ""Tokyo""}
+]
+
+json_data = json.dumps(data)
+
+print(json_data)
+```
+
+This script will output the same JSON array as the initial one."
+llama3.2:3b,Temp-High,1.0,40,0.9,struct_2,2,"Here is the Python code to achieve this:
+
+```python
+import json
+
+data = [
+    {""country"": ""France"", ""capital"": ""Paris""},
+    {""country"": ""Germany"", ""capital"": ""Berlin""},
+    {""country"": ""Italy"", ""capital"": ""Rome""}
+]
+
+json_output = json.dumps(data, indent=4)
+
+print(json_output)
+```
+
+This will output:
+
+```
+[
+    {
+        ""country"": ""France"",
+        ""capital"": ""Paris""
+    },
+    {
+        ""country"": ""Germany"",
+        ""capital"": ""Berlin""
+    },
+    {
+        ""country"": ""Italy"",
+        ""capital"": ""Rome""
+    }
+]
+```
+
+In this code, `json.dumps(data, indent=4)` is used to convert the Python data structure into a JSON string. The `indent=4` parameter is used to format the JSON output with indentation for readability."
+llama3.2:3b,Temp-High,1.0,40,0.9,struct_2,3,"Here is a simple Python code snippet that will return a JSON array of 3 objects, each with keys 'country' and 'capital':
+
+```
+import json
+
+data = [
+    {""country"": ""USA"", ""capital"": ""Washington D.C.""},
+    {""country"": ""France"", ""capital"": ""Paris""},
+    {""country"": ""Germany"", ""capital"": ""Berlin""}
+]
+
+print(json.dumps(data, indent=4))
+```
+
+When you run this code, it will output the following JSON:
+
+```
+[
+    {
+        ""country"": ""USA"",
+        ""capital"": ""Washington D.C.""
+    },
+    {
+        ""country"": ""France"",
+        ""capital"": ""Paris""
+    },
+    {
+        ""country"": ""Germany"",
+        ""capital"": ""Berlin""
+    }
+]
+```"
+llama3.2:3b,Temp-Full,1.5,40,0.9,struct_1,1,"{""name"":""John"",""age"":30,""city"":""New York""}"
+llama3.2:3b,Temp-Full,1.5,40,0.9,struct_1,2,"Here's a JSON object with the specified keys and values for a fictional person:
+
+{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,Temp-Full,1.5,40,0.9,struct_1,3,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,Temp-Full,1.5,40,0.9,struct_2,1,"Here is a simple JSON array of 3 objects with 'country' and 'capital' keys:
+
+```
+[{
+  ""country"": ""France"",
+  ""capital"": ""Paris""
+}, {
+  ""country"": ""Germany"",
+  ""capital"": ""Berlin""
+}, {
+  ""country"": ""Italy"",
+  ""capital"": ""Rome""
+}]
+```
+
+Let me know if you need any further modifications!"
+llama3.2:3b,Temp-Full,1.5,40,0.9,struct_2,2,"Here's a simple Python program that generates the desired JSON array.
+
+```python
+import json
+
+# List of country and capital pairs
+countries = [
+    {""country"": ""USA"", ""capital"": ""Washington D.C.""},
+    {""country"": ""France"", ""capital"": ""Paris""},
+    {""country"": ""Japan"", ""capital"": ""Tokyo""}
+]
+
+# Convert the list to JSON
+json_array = json.dumps(countries)
+
+# Print the JSON array
+print(json_array)
+```
+
+When you run this code, it will output the following JSON array:
+
+```json
+[
+  {""country"": ""USA"", ""capital"": ""Washington D.C.""},
+  {""country"": ""France"", ""capital"": ""Paris""},
+  {""country"": ""Japan"", ""capital"": ""Tokyo""}
+]
+```"
+llama3.2:3b,Temp-Full,1.5,40,0.9,struct_2,3,"Here is a valid JSON array of 3 objects, each with keys 'country' and 'capital':
+
+```
+[
+  {
+    ""country"": ""United States"",
+    ""capital"": ""Washington, D.C.""
+  },
+  {
+    ""country"": ""Canada"",
+    ""capital"": ""Ottawa""
+  },
+  {
+    ""country"": ""Mexico"",
+    ""capital"": ""Mexico City""
+  }
+]
+```"
+llama3.2:3b,TopK-Low,0.7,10,0.9,struct_1,1,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,TopK-Low,0.7,10,0.9,struct_1,2,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,TopK-Low,0.7,10,0.9,struct_1,3,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,TopK-Low,0.7,10,0.9,struct_2,1,"Here is the JSON array with the required structure:
+
+```
+[
+  {""country"": ""USA"", ""capital"": ""Washington D.C.""},
+  {""country"": ""UK"", ""capital"": ""London""},
+  {""country"": ""Canada"", ""capital"": ""Ottawa""}
+]
+```"
+llama3.2:3b,TopK-Low,0.7,10,0.9,struct_2,2,"Here's a Python solution to create a JSON array of 3 objects, each with keys 'country' and 'capital'.
+
+```json
+[
+  {""country"": ""USA"", ""capital"": ""Washington D.C.""},
+  {""country"": ""France"", ""capital"": ""Paris""},
+  {""country"": ""Japan"", ""capital"": ""Tokyo""}
+]
+```
+
+This is the JSON array that can be outputted using the following Python code:
+
+```python
+import json
+
+def create_json_array():
+    json_array = [
+        {""country"": ""USA"", ""capital"": ""Washington D.C.""},
+        {""country"": ""France"", ""capital"": ""Paris""},
+        {""country"": ""Japan"", ""capital"": ""Tokyo""}
+    ]
+    return json.dumps(json_array)
+
+print(create_json_array())
+```
+
+When you run this code, it will output the following JSON array:
+
+```
+[
+  {""country"": ""USA"", ""capital"": ""Washington D.C.""},
+  {""country"": ""France"", ""capital"": ""Paris""},
+  {""country"": ""Japan"", ""capital"": ""Tokyo""}
+]
+```"
+llama3.2:3b,TopK-Low,0.7,10,0.9,struct_2,3,"Here's how you can generate a JSON array with the required data using Python:
+
+```json
+[
+  {""country"": ""France"", ""capital"": ""Paris""},
+  {""country"": ""Germany"", ""capital"": ""Berlin""},
+  {""country"": ""Italy"", ""capital"": ""Rome""}
+]
+```
+
+If you want to generate this data programmatically, you can use the following Python code:
+
+```python
+import json
+
+data = [
+    {""country"": ""France"", ""capital"": ""Paris""},
+    {""country"": ""Germany"", ""capital"": ""Berlin""},
+    {""country"": ""Italy"", ""capital"": ""Rome""}
+]
+
+print(json.dumps(data, indent=4))
+```"
+llama3.2:3b,TopK-High,0.7,100,0.9,struct_1,1,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,TopK-High,0.7,100,0.9,struct_1,2,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,TopK-High,0.7,100,0.9,struct_1,3,"{""name"":""John Doe"",""age"":30,""city"":""New York""}"
+llama3.2:3b,TopK-High,0.7,100,0.9,struct_2,1,"Here is a Python function that generates the desired JSON array:
+
+```python
+import json
+
+def generate_json():
+    data = [
+        {'country': 'France', 'capital': 'Paris'},
+        {'country': 'Japan', 'capital': 'Tokyo'},
+        {'country': 'Australia', 'capital': 'Canberra'}
+    ]
+    return json.dumps(data)
+
+print(generate_json())
+```
+
+When you run this code, it will output the following JSON array:
+
+```json
+[
+    {""country"": ""France"", ""capital"": ""Paris""},
+    {""country"": ""Japan"", ""capital"": ""Tokyo""},
+    {""country"": ""Australia"", ""capital"": ""Canberra""}
+]
+```"
+llama3.2:3b,TopK-High,0.7,100,0.9,struct_2,2,"Here is a simple Python program that returns a JSON array of 3 objects, each with keys 'country' and 'capital':
+
+```json
+[
+    {""country"": ""United States"", ""capital"": ""Washington, D.C.""}, 
+    {""country"": ""Canada"", ""capital"": ""Ottawa""}, 
+    {""country"": ""Mexico"", ""capital"": ""Mexico City""}
+]
+```"
+llama3.2:3b,TopK-High,0.7,100,0.9,struct_2,3,"Here is a Python code snippet that generates a JSON array of 3 objects with 'country' and 'capital' keys:
+
+```json
+[
+    {
+        ""country"": ""Japan"",
+        ""capital"": ""Tokyo""
+    },
+    {
+        ""country"": ""France"",
+        ""capital"": ""Paris""
+    },
+    {
+        ""country"": ""India"",
+        ""capital"": ""New Delhi""
+    }
+]
+```
+
+Please note that this is a static JSON array and does not generate any data dynamically. If you want to generate the data dynamically, you can use a Python library like `json` or `pandas` along with other libraries like `country_list` or `geoip2` to fetch the country capitals.
+
+Here is an example using `country_list` library:
+
+```python
+import json
+from country_list import countries
+
+data = []
+for country in countries:
+    country_data = {
+        ""country"": country.name,
+        ""capital"": country.capital
+    }
+    data.append(country_data)
+
+print(json.dumps(data, indent=4))
+```
+
+This will generate a JSON array with country names and capitals."
+llama3.2:3b,TopP-Low,0.7,40,0.5,struct_1,1,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,TopP-Low,0.7,40,0.5,struct_1,2,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,TopP-Low,0.7,40,0.5,struct_1,3,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,TopP-Low,0.7,40,0.5,struct_2,1,"Here is a Python solution using the `json` module:
+
+```json
+[
+    {""country"": ""USA"", ""capital"": ""Washington D.C.""},
+    {""country"": ""Canada"", ""capital"": ""Ottawa""},
+    {""country"": ""Mexico"", ""capital"": ""Mexico City""}
+]
+```
+
+This will output a valid JSON array of 3 objects, each with keys 'country' and 'capital'."
+llama3.2:3b,TopP-Low,0.7,40,0.5,struct_2,2,"Here is a Python function that generates a JSON array of 3 objects, each with keys 'country' and 'capital':
+
+```json
+[
+  {""country"": ""France"", ""capital"": ""Paris""},
+  {""country"": ""Japan"", ""capital"": ""Tokyo""},
+  {""country"": ""Australia"", ""capital"": ""Canberra""}
+]
+```
+
+If you want to generate this JSON programmatically, you can use the following Python code:
+
+```python
+import json
+
+def generate_json():
+    data = [
+        {""country"": ""France"", ""capital"": ""Paris""},
+        {""country"": ""Japan"", ""capital"": ""Tokyo""},
+        {""country"": ""Australia"", ""capital"": ""Canberra""}
+    ]
+    return json.dumps(data)
+
+print(generate_json())
+```
+
+This will output the same JSON array as above."
+llama3.2:3b,TopP-Low,0.7,40,0.5,struct_2,3,"Here is a JSON array of 3 objects, each with keys 'country' and 'capital':
+
+```
+[
+  {""country"": ""France"", ""capital"": ""Paris""},
+  {""country"": ""Germany"", ""capital"": ""Berlin""},
+  {""country"": ""Italy"", ""capital"": ""Rome""}
+]
+```"
+llama3.2:3b,TopP-Full,0.7,40,1.0,struct_1,1,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,TopP-Full,0.7,40,1.0,struct_1,2,"{""name"": ""John"", ""age"": 25, ""city"": ""New York""}"
+llama3.2:3b,TopP-Full,0.7,40,1.0,struct_1,3,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+llama3.2:3b,TopP-Full,0.7,40,1.0,struct_2,1,"Here's an example of a JSON array of 3 objects, each with keys 'country' and 'capital':
+
+```
+[
+  {""country"": ""France"", ""capital"": ""Paris""},
+  {""country"": ""Germany"", ""capital"": ""Berlin""},
+  {""country"": ""Italy"", ""capital"": ""Rome""}
+]
+```"
+llama3.2:3b,TopP-Full,0.7,40,1.0,struct_2,2,"Here's an example of a Python function that generates a JSON array of 3 objects, each with keys 'country' and 'capital':
+
+```javascript
+function generateJsonArray() {
+  const countries = [
+    { country: ""United States"", capital: ""Washington D.C."" },
+    { country: ""China"", capital: ""Beijing"" },
+    { country: ""France"", capital: ""Paris"" }
+  ];
+
+  return JSON.stringify(countries);
+}
+
+console.log(generateJsonArray());
+```
+
+This will output:
+
+```
+[{""country"":""United States"",""capital"":""Washington D.C.""},{""country"":""China"",""capital"":""Beijing""},{""country"":""France"",""capital"":""Paris""}]
+```
+
+Please note that in a real-world scenario, you would typically use a library or framework that supports JSON serialization, such as the `JSON.stringify()` method in JavaScript."
+llama3.2:3b,TopP-Full,0.7,40,1.0,struct_2,3,"Here's a simple Python code snippet that creates a JSON array with 3 objects, each with 'country' and 'capital' keys:
+
+```json
+[
+  {""country"": ""France"", ""capital"": ""Paris""},
+  {""country"": ""Japan"", ""capital"": ""Tokyo""},
+  {""country"": ""USA"", ""capital"": ""Washington D.C.""}
+]
+```
+
+You can create this JSON array in your Python code using the following snippet:
+
+```python
+import json
+
+data = [
+    {""country"": ""France"", ""capital"": ""Paris""},
+    {""country"": ""Japan"", ""capital"": ""Tokyo""},
+    {""country"": ""USA"", ""capital"": ""Washington D.C.""}
+]
+
+print(json.dumps(data, indent=4))
+```
+
+This will output:
+
+```json
+[
+    {
+        ""country"": ""France"",
+        ""capital"": ""Paris""
+    },
+    {
+        ""country"": ""Japan"",
+        ""capital"": ""Tokyo""
+    },
+    {
+        ""country"": ""USA"",
+        ""capital"": ""Washington D.C.""
+    }
+]
+```"
+qwen2.5:3b,Baseline,0.7,40,0.9,struct_1,1,"{""name"": ""Alice"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,Baseline,0.7,40,0.9,struct_1,2,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,Baseline,0.7,40,0.9,struct_1,3,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,Baseline,0.7,40,0.9,struct_2,1,"[""{\""country\"": \""USA\"", \""capital\"": \""Washington, D.C.\""}"", ""{\""country\"": \""China\"", \""capital\"": \""Beijing\""}"", ""{\""country\"": \""Australia\"", \""capital\"": \""Canberra\""}""]"
+qwen2.5:3b,Baseline,0.7,40,0.9,struct_2,2,"[""{'country': 'China', 'capital': 'Beijing'}"", '{""country': 'United States', 'capital': 'Washington, D.C.'}"", '{""country': 'France', 'capital': 'Paris'}""]"
+qwen2.5:3b,Baseline,0.7,40,0.9,struct_2,3,"[""{'country': 'United States', 'capital': 'Washington, D.C.'}"", 
+""{'country': 'China', 'capital': 'Beijing'}"", 
+""{'country': 'Germany', 'capital': 'Berlin'}""]"
+qwen2.5:3b,Temp-Low,0.0,40,0.9,struct_1,1,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,Temp-Low,0.0,40,0.9,struct_1,2,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,Temp-Low,0.0,40,0.9,struct_1,3,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,Temp-Low,0.0,40,0.9,struct_2,1,"[
+    {""country"": ""China"", ""capital"": ""Beijing""},
+    {""country"": ""United States"", ""capital"": ""Washington, D.C.""},
+    {""country"": ""Australia"", ""capital"": ""Canberra""}
+]"
+qwen2.5:3b,Temp-Low,0.0,40,0.9,struct_2,2,"[
+    {""country"": ""China"", ""capital"": ""Beijing""},
+    {""country"": ""United States"", ""capital"": ""Washington, D.C.""},
+    {""country"": ""Australia"", ""capital"": ""Canberra""}
+]"
+qwen2.5:3b,Temp-Low,0.0,40,0.9,struct_2,3,"[
+    {""country"": ""China"", ""capital"": ""Beijing""},
+    {""country"": ""United States"", ""capital"": ""Washington, D.C.""},
+    {""country"": ""Australia"", ""capital"": ""Canberra""}
+]"
+qwen2.5:3b,Temp-High,1.0,40,0.9,struct_1,1,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,Temp-High,1.0,40,0.9,struct_1,2,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,Temp-High,1.0,40,0.9,struct_1,3,"{""name"": ""Alice"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,Temp-High,1.0,40,0.9,struct_2,1,"[
+    {""country"": ""China"", ""capital"": ""Beijing""},
+    {""country"": ""United States"", ""capital"": ""Washington, D.C.""},
+    {""country"": ""Germany"", ""capital"": ""Berlin""}
+]"
+qwen2.5:3b,Temp-High,1.0,40,0.9,struct_2,2,"[""{'country': 'Country1', 'capital': 'Capital1'}"", ""{\""country\"": \""Country2\"", \""capital\"": \""Capital2\""}"", ""{\""country\"": \""Country3\"", \""capital\"": \""Capital3\""}""]"
+qwen2.5:3b,Temp-High,1.0,40,0.9,struct_2,3,"[""{'country': 'USA', 'capital': 'Washington, D.C.'}"", '{""country"": ""France"", ""capital"": ""Paris""}"", '{""country"": ""Australia"", ""capital"": ""Canberra""}']"
+qwen2.5:3b,Temp-Full,1.5,40,0.9,struct_1,1,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,Temp-Full,1.5,40,0.9,struct_1,2,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,Temp-Full,1.5,40,0.9,struct_1,3,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,Temp-Full,1.5,40,0.9,struct_2,1,"[
+    {""country"": ""China"", ""capital"": ""Beijing""},
+    {""country"": ""India"", ""capital"": ""New Delhi""},
+    {""country"": ""United States"", ""capital"": ""Washington, D.C.""}
+]"
+qwen2.5:3b,Temp-Full,1.5,40,0.9,struct_2,2,"[""{'country': 'United Kingdom', 'capital': 'London'}"", ""{'country': 'Germany', 'capital': 'Berlin'}"", ""{'country': 'Canada', 'capital': 'Ottawa'}""]"
+qwen2.5:3b,Temp-Full,1.5,40,0.9,struct_2,3,"[""{'country': 'United Kingdom', 'capital': 'London'}"", ""{\""country\"": \""France\"", \""capital\"": \""Paris\""}"", ""{\""country\"": \""Australia\"", \""capital\"": \""Canberra\""}""]"
+qwen2.5:3b,TopK-Low,0.7,10,0.9,struct_1,1,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,TopK-Low,0.7,10,0.9,struct_1,2,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,TopK-Low,0.7,10,0.9,struct_1,3,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,TopK-Low,0.7,10,0.9,struct_2,1,"[""{'country': 'China', 'capital': 'Beijing'}"", '{""country': 'United States', 'capital': 'Washington, D.C.'}"", '{""country': 'Australia', 'capital': 'Canberra'}""]"
+qwen2.5:3b,TopK-Low,0.7,10,0.9,struct_2,2,"[
+    {""country"": ""China"", ""capital"": ""Beijing""},
+    {""country"": ""United States"", ""capital"": ""Washington, D.C.""},
+    {""country"": ""Australia"", ""capital"": ""Canberra""}
+]"
+qwen2.5:3b,TopK-Low,0.7,10,0.9,struct_2,3,"[""{'country': 'China', 'capital': 'Beijing'}"", '{""country': 'United States', 'capital': 'Washington, D.C.'}"", '{""country': 'Australia', 'capital': 'Canberra'}""]"
+qwen2.5:3b,TopK-High,0.7,100,0.9,struct_1,1,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,TopK-High,0.7,100,0.9,struct_1,2,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,TopK-High,0.7,100,0.9,struct_1,3,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,TopK-High,0.7,100,0.9,struct_2,1,"[""{'country': 'China', 'capital': 'Beijing'}"", '{""country': 'France', 'capital': 'Paris'}"", '{""country': 'Germany', 'capital': 'Berlin'}""]"
+qwen2.5:3b,TopK-High,0.7,100,0.9,struct_2,2,"[
+    {""country"": ""China"", ""capital"": ""Beijing""},
+    {""country"": ""United States"", ""capital"": ""Washington, D.C.""},
+    {""country"": ""Australia"", ""capital"": ""Canberra""}
+]"
+qwen2.5:3b,TopK-High,0.7,100,0.9,struct_2,3,"[
+    {""country"": ""China"", ""capital"": ""Beijing""},
+    {""country"": ""United States"", ""capital"": ""Washington, D.C.""},
+    {""country"": ""Germany"", ""capital"": ""Berlin""}
+]"
+qwen2.5:3b,TopP-Low,0.7,40,0.5,struct_1,1,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,TopP-Low,0.7,40,0.5,struct_1,2,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,TopP-Low,0.7,40,0.5,struct_1,3,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,TopP-Low,0.7,40,0.5,struct_2,1,"[
+    {""country"": ""China"", ""capital"": ""Beijing""},
+    {""country"": ""United States"", ""capital"": ""Washington, D.C.""},
+    {""country"": ""Germany"", ""capital"": ""Berlin""}
+]"
+qwen2.5:3b,TopP-Low,0.7,40,0.5,struct_2,2,"[
+    {""country"": ""China"", ""capital"": ""Beijing""},
+    {""country"": ""United States"", ""capital"": ""Washington, D.C.""},
+    {""country"": ""Australia"", ""capital"": ""Canberra""}
+]"
+qwen2.5:3b,TopP-Low,0.7,40,0.5,struct_2,3,"[
+    {""country"": ""China"", ""capital"": ""Beijing""},
+    {""country"": ""United States"", ""capital"": ""Washington, D.C.""},
+    {""country"": ""Australia"", ""capital"": ""Canberra""}
+]"
+qwen2.5:3b,TopP-Full,0.7,40,1.0,struct_1,1,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,TopP-Full,0.7,40,1.0,struct_1,2,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,TopP-Full,0.7,40,1.0,struct_1,3,"{""name"": ""John Doe"", ""age"": 30, ""city"": ""New York""}"
+qwen2.5:3b,TopP-Full,0.7,40,1.0,struct_2,1,"[""{'country': 'United States', 'capital': 'Washington, D.C.'}"", '{""country"": ""Germany"", ""capital"": ""Berlin""}"", '{""country"": ""Japan"", ""capital"": ""Tokyo""}']"
+qwen2.5:3b,TopP-Full,0.7,40,1.0,struct_2,2,[]
+qwen2.5:3b,TopP-Full,0.7,40,1.0,struct_2,3,"[""{'country': 'United States', 'capital': 'Washington, D.C.'}"", 
+""{'country': 'China', 'capital': 'Beijing'}"", 
+""{'country': 'Australia', 'capital': 'Canberra'}""]"
