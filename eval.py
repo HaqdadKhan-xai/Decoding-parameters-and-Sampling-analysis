@@ -1,13 +1,4 @@
-"""
-eval.py
-Reads the three (already merged, both-models-combined) CSVs from results/
-and produces:
-    - Determinism:   1 table + 1 grouped bar plot
-    - Hallucination: 1 table (per-difficulty) + 3 subplots (easy/medium/difficult)
-    - Structure:     1 table (per-prompt) + 1 grouped bar plot (overall avg)
 
-Run this AFTER merging your CSV with your teammate's CSV for each category.
-"""
 
 import os
 import re
