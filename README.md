@@ -4,7 +4,6 @@
 ![Ollama](https://img.shields.io/badge/Ollama-Local%20LLM-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![Llama](https://img.shields.io/badge/Llama%203.2-3B-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 ![Qwen](https://img.shields.io/badge/Qwen%202.5-3B-6C3CE9?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-Data-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-Plots-11557C?style=for-the-badge)
 
 A group experiment on how sampling parameters (**temperature, top-k, top-p**) affect the behaviour of small local language models, run offline using [Ollama](https://ollama.com).
@@ -15,9 +14,9 @@ We compared **Llama 3.2 3B** and **Qwen 2.5 3B** across 8 sampling configuration
 
 | Member | GitHub |
 |---|---|
-| Member 1 | [@HaqdadKhan-xai](https://github.com/HaqdadKhan-xai) |
+| Member 1 | [@HaqdadKhan-xai](https://github.com/HaqdadKhan-xai)       |
 | Member 2 | [@enamulhaq768-star](https://github.com/enamulhaq768-star) |
-| Member 3 | [@hassan84-coder](https://github.com/hassan84-coder) |
+| Member 3 | [@hassan84-coder](https://github.com/hassan84-coder)       |
 
 ## What We Tested
 
@@ -50,7 +49,6 @@ Only **temperature = 0.0** produced repeatable output. Both models scored simila
 
 At temperature 0, both models repeated the same wrong answer every time. Llama kept answering "Asif Ali Zardari" and Qwen kept answering "Ghulam Muhammad".
 
-> Deterministic does not mean correct.
 
 ### Structure (JSON Validity)
 
