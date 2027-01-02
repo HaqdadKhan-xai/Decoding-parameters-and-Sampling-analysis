@@ -1,4 +1,6 @@
+# our first model run by my fellow...
 MODEL_NAME = "llama3.2:3b"   
+# this one run by me...
 # MODEL_NAME = "qwen2.5:3b"
 # ---- Experiment settings ----
 N_REPEATS = 3        
