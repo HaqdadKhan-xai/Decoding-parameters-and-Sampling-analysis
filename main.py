@@ -10,7 +10,7 @@ CSV_HEADER = [
     "prompt_id", "run_number", "raw_output"
 ]
 
-
+# ollama calling....
 def call_ollama(prompt_text, temperature, top_k, top_p):
     """Send one generation request to the local Ollama server via the ollama library."""
     response = ollama.generate(
